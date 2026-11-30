@@ -1,0 +1,8 @@
+id,name,email,age,city
+1,Asha Rao,asha@example.com,29,Hyderabad
+2,Ben Cruz,ben@example.com,,Mumbai
+3,Asha Rao,asha@example.com,29,Hyderabad
+4,Chen Li,chen@example.com,35,
+5,Diya Nair,diya@example.com,not_a_number,Pune
+6,Eli,eli@example.com,41,Delhi
+7,,frank@example.com,27,Chennai
